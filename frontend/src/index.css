@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Amazon Ember", Arial, sans-serif;
+  background: #f3f3f3;
+  color: #0F1111;
+}
+
+/* Amazon-style scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #888; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
+
+/* Star ratings */
+.stars { color: #FFA41C; }
+
+/* Amazon yellow buttons */
+.btn-amazon {
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  border: 1px solid #a88734;
+  border-radius: 3px;
+  color: #111;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 7px 18px;
+}
+.btn-amazon:hover { background: linear-gradient(to bottom, #f5d78e, #eeb933); }
+
+/* Cart button */
+.btn-cart {
+  background: linear-gradient(to bottom, #f7ca00, #f0c14b);
+  border: 1px solid #c89411;
+  border-radius: 3px;
+  color: #111;
+  cursor: pointer;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.btn-cart:hover { background: linear-gradient(to bottom, #f5c518, #e5a800); }
+
+/* Buy now button */
+.btn-buynow {
+  background: linear-gradient(to bottom, #f7a600, #e97200);
+  border: 1px solid #c27b00;
+  border-radius: 3px;
+  color: #111;
+  cursor: pointer;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Category hover */
+.category-card:hover { box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+
+/* Product card */
+.product-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+
+/* Nav link hover */
+.nav-link:hover { outline: 1px solid white; border-radius: 2px; }
